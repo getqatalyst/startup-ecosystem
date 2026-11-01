@@ -271,3 +271,24 @@ programs:
     access: application
     cadence:
       - cohort
+  - id: harvard-innovation-labs-venture-incubation-program
+    name: Venture Incubation Program
+    url: https://innovationlabs.harvard.edu/articles/harvard-innovation-labs-fall-membership-2026
+    types:
+      - incubator
+      - mentorship
+    stages:
+      - validate
+      - build
+    stage_basis: "The program provides dedicated coaching and clear milestones to help teams progress from validating a problem and solution to demonstrating early traction and preparing for investment."
+    audiences:
+      - founders
+    eligibility:
+      affiliation:
+        - org: harvard-university
+          role: student
+          quote: "Additionally, for high-potential student founders committed to making meaningful progress on their ventures, the Harvard Innovation Labs is also introducing a new Venture Incubation Program."
+    access: application
+    review:
+      - access
+      - url
