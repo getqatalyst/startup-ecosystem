@@ -6,6 +6,7 @@ aliases:
 url: https://www.hbs.edu/entrepreneurship/
 hosts:
   - www.hbs.edu/entrepreneurship
+  - www.hbs.edu/newventurecompetition
 parent: harvard-business-school
 cats:
   - university
@@ -39,6 +40,9 @@ programs:
           degree: MBA
           class: 2028
           quote: "Please note that only MBA students who graduate in 2028 are eligible."
+      venture:
+        - gate: sector
+          quote: "Rock Venture Catalyst does not support an ETA pathway through the Founder track."
     delivery: hybrid
     where:
       - us-ma-boston
@@ -47,6 +51,7 @@ programs:
     access: application
     cadence:
       - annual
+    duration: 12 weeks
     review:
       - stages
   - id: hbs-new-venture-competition
@@ -70,6 +75,13 @@ programs:
           role: student
           degree: MBA
           quote: "Participating teams require at least one Harvard Business School MBA student who plays a primary role in the business and will participate in all round of coaching and judging."
+      venture:
+        - gate: funding-raised
+          quote: "The limit for seed capital raised is $1,500,000."
+        - gate: revenue
+          quote: "The limit in revenue generated is $2,000,000."
+        - gate: sector
+          quote: "plans to create hedge funds, entrepreneurship through acquisition (ETA), consulting companies, investment firms, private equity or venture capital funds are not eligible."
     founder_receives:
       - prize
     access: application
@@ -78,11 +90,23 @@ programs:
   - id: hbs-nvc-social-enterprise
     variant_of: hbs-new-venture-competition
     name: New Venture Competition, Social Enterprise Track
+    url: https://www.hbs.edu/newventurecompetition/social-enterprise-track
     eligibility:
       affiliation:
         - org: harvard-business-school
           role: student
           degree: MBA
+          quote: "Each participating team must include at least one graduate student who is either: Harvard Business School (HBS) MBA student HKS SICI Fellow (graduate students only)"
+        - org_name: Harvard Kennedy School
+          role: student
+          quote: "Each participating team must include at least one graduate student who is either: Harvard Business School (HBS) MBA student HKS SICI Fellow (graduate students only)"
+      venture:
+        - gate: revenue
+          quote: "Revenues or donations since inception (either earned or contributed) are generally $100,000 or less"
+        - gate: business-age
+          quote: "Operation began no earlier than February 1 of the year prior to the Competition"
+        - gate: team
+          quote: "Full-time equivalent employee head count is no greater than 1.0"
       venture_type:
         - nonprofit
         - for-profit
@@ -139,6 +163,9 @@ programs:
   - id: hbs-founder-pathways
     name: Founder Pathways
     url: https://www.hbs.edu/entrepreneurship/mba/founder-pathways/
+    partners:
+      - org: hbs-health-care-initiative
+        role: co-runs
     types:
       - course
       - community
@@ -209,6 +236,6 @@ programs:
       venture:
         - gate: funding-raised
           quote: "Funded Seed–Series C or growing revenue at a fast pace"
+    open_to:
+      - global
     access: invite
-    review:
-      - open_to
