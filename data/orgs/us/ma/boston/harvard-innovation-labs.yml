@@ -69,6 +69,7 @@ programs:
     stages:
       - validate
       - build
+    stage_basis: "Ventures that qualify as semifinalists typically have made substantive progress beyond the initial ideation and validation stages."
     audiences:
       - founders
     eligibility:
@@ -79,6 +80,9 @@ programs:
         - org: harvard-university
           role: affiliate
           quote: "Ventures led by at least one fully matriculated, degree-seeking Harvard student, from any Harvard school (including undergraduate or graduate students); postdoctoral fellow; or clinical trainee are eligible to apply for the PIC."
+        - org: harvard-university
+          role: alumni
+          quote: "Alumni and affiliate-led ventures currently participating in Launch Lab X, the Climate Circle, Pagliuca Harvard Life Lab, or Blavatnik Harvard Life Lab Longwood are eligible to compete in the PIC"
       venture:
         - gate: funding-raised
           quote: "Student ventures that have raised more than $750,000 by the stated application deadline are ineligible to participate."
@@ -87,8 +91,6 @@ programs:
     access: application
     cadence:
       - annual
-    review:
-      - stages
   - id: harvard-innovation-labs-launch-lab-x
     name: Launch Lab X
     aliases:
@@ -125,13 +127,32 @@ programs:
       - annual
     duration: 8 months
   - id: harvard-innovation-labs-llx-summer-accelerator
-    variant_of: harvard-innovation-labs-launch-lab-x
-    name: Launch Lab X Summer Accelerator
+    name: Summer X
+    aliases:
+      - Launch Lab X Summer Accelerator
+    url: https://innovationlabs.harvard.edu/labs/alumni-launch-lab/summer-x
+    types:
+      - accelerator
     stages:
       - validate
-    stage_basis: "Earlier stage teams may be invited to participate in the Summer Accelerator with the goal of being admitted into LLX at the end of the summer."
-    access: invite
+      - build
+    stage_basis: "The program is for founders who have begun building traction for their venture and are ready to accelerate that momentum."
+    audiences:
+      - founders
+    eligibility:
+      affiliation:
+        - org: harvard-university
+          role: student
+          quote: "Summer X is a 10-week accelerator for current Harvard students and alumni who are ready to dedicate their summer to making meaningful progress on their ventures."
+        - org: harvard-university
+          role: alumni
+          quote: "Summer X is a 10-week accelerator for current Harvard students and alumni who are ready to dedicate their summer to making meaningful progress on their ventures."
+    access: application
+    cadence:
+      - annual
     duration: 10 weeks
+    review:
+      - open_to
   - id: harvard-innovation-labs-climate-circle
     name: Climate Circle Accelerator
     aliases:
@@ -207,6 +228,9 @@ programs:
   - id: harvard-innovation-labs-pagliuca-life-lab
     name: Pagliuca Harvard Life Lab
     url: https://innovationlabs.harvard.edu/labs/pagliuca-harvard-life-lab
+    partners:
+      - org: labcentral
+        role: co-runs
     types:
       - incubator
       - coworking
@@ -215,7 +239,6 @@ programs:
       - validate
       - build
       - operate
-    stage_basis: "A wet laboratory and co-working space for high-potential biotech and life science ventures at Harvard."
     audiences:
       - founders
     eligibility:
@@ -234,6 +257,10 @@ programs:
           quote: "The Pagliuca Harvard Life Lab is a state-of-the-art wet laboratory and co-working space for high-potential biotech and life science ventures at Harvard."
         - gate: team
           quote: "Students, alumni, faculty, or postdocs of Harvard University or an affiliate institution that are a c-suite member or co-founder are all encouraged to apply."
+        - gate: team
+          quote: "The Harvard founder, or Harvard team lead, must be located on-site."
+        - gate: funding-raised
+          quote: "Faculty and alumni ventures should have institutional funding (e.g., commercialization grants, angel funding, or VC funding)."
     delivery: in-person
     where:
       - us-ma-boston
@@ -242,6 +269,8 @@ programs:
     cadence:
       - rolling
     last_verified: 2026-10
+    review:
+      - stages
   - id: harvard-innovation-labs-navab-social-impact-fellowship
     name: Navab Social Impact Fellowship Fund
     aliases:
@@ -264,8 +293,52 @@ programs:
           role: affiliate
           quote: "The venture has an active founder or co-founder who is a matriculated, degree-seeking Harvard undergraduate or graduate Harvard student, Harvard postdoctoral fellow or clinical fellow."
       venture:
+        - gate: sector
+          quote: "provides grants to social impact ventures led by Harvard students"
         - gate: funding-raised
           quote: "The venture has not raised more than $750K"
+    founder_receives:
+      - grant
+    access: application
+    cadence:
+      - cohort
+  - id: harvard-innovation-labs-venture-incubation-program
+    name: Venture Incubation Program
+    url: https://innovationlabs.harvard.edu/labs/student-i-lab/venture-incubation
+    types:
+      - incubator
+      - mentorship
+    stages:
+      - validate
+      - build
+    stage_basis: "Clear stage criteria help founders understand what progress looks like."
+    audiences:
+      - founders
+    eligibility:
+      affiliation:
+        - org: harvard-university
+          role: student
+          quote: "Our venture incubation program is for Harvard student founders who are committed to making meaningful progress on their ventures with stage-based support from dedicated i-lab coaches."
+    access: application
+    cadence:
+      - ongoing
+  - id: harvard-innovation-labs-ingenuity-awards
+    name: Ingenuity Awards
+    url: https://innovationlabs.harvard.edu/presidents-innovation-challenge/ingenuity-awards
+    types:
+      - competition
+      - grant
+    stages:
+      - spark
+    stage_basis: "Celebrating idea-stage innovations from student i-lab members."
+    audiences:
+      - aspiring
+      - founders
+    eligibility:
+      affiliation:
+        - org: harvard-university
+          role: student
+          quote: "Harvard students from all 13 schools who are active Student i-lab members."
     founder_receives:
       - grant
     access: application

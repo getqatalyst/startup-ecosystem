@@ -51,6 +51,19 @@ programs:
     review:
       - open_to
       - eligibility.venture
+  - id: hbs-foundry-deep-tech-bootcamp
+    name: Deep Tech Bootcamp
+    variant_of: hbs-foundry-bootcamp
+    url: https://www.hbs.edu/foundry/bootcamps/deep-tech
+    stage_basis: "Just a technical insight and the curiosity to explore it."
+    eligibility:
+      venture:
+        - gate: sector
+          quote: "A 4-week virtual program for deep tech founders ready to move from raw idea to funding-ready pitch."
+    duration: 4 weeks
+    review:
+      - open_to
+      - fee
   - id: hbs-foundry-catalyst
     name: Foundry Catalyst
     aliases:
